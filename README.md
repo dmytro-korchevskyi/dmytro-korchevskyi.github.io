@@ -3,7 +3,7 @@
 A single-page React (Vite) site for a CV, deployed to GitHub Pages.
 
 ## Edit the content
-All CV text is in `src/cv.js`. Replace the placeholder values there.
+All CV content is in `src/data-provider/resume.json`, in the [JSON Resume](https://jsonresume.org/schema) format. Edit it and push.
 
 ## Run locally
 ```bash

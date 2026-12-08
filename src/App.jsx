@@ -1,4 +1,12 @@
-import { cv } from './cv.js'
+import resume from './data-provider/resume.json'
+
+const { basics, work = [], education = [], skills = [], languages = [] } = resume
+
+function formatDate(d) {
+  if (!d) return 'Present'
+  const [y, m] = d.split('-')
+  return m ? new Date(+y, +m - 1).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }) : y
+}
 
 function Section({ title, children }) {
   return (
@@ -10,13 +18,18 @@ function Section({ title, children }) {
 }
 
 export default function App() {
+  const location = [basics.location?.city, basics.location?.region, basics.location?.countryCode]
+    .filter(Boolean)
+    .join(', ')
+
   return (
     <main className="page">
       <header className="header">
         <div>
-          <h1>{cv.name}</h1>
+          <h1>{basics.name}</h1>
           <p className="subtitle">
-            {cv.title} · {cv.location}
+            {basics.label}
+            {location && ` · ${location}`}
           </p>
         </div>
         <button className="print" onClick={() => window.print()}>
@@ -25,71 +38,107 @@ export default function App() {
       </header>
 
       <ul className="contacts">
-        {cv.contacts.map((c) => (
-          <li key={c.label}>
-            <span className="muted">{c.label}</span>{' '}
-            <a href={c.href} target="_blank" rel="noreferrer">
-              {c.value}
+        {basics.email && (
+          <li>
+            <span className="muted">Email</span> <a href={`mailto:${basics.email}`}>{basics.email}</a>
+          </li>
+        )}
+        {basics.url && (
+          <li>
+            <span className="muted">Website</span> <a href={basics.url}>{basics.url.replace(/^https?:\/\//, '')}</a>
+          </li>
+        )}
+        {(basics.profiles || []).map((p) => (
+          <li key={p.network}>
+            <span className="muted">{p.network}</span>{' '}
+            <a href={p.url} target="_blank" rel="noreferrer">
+              {p.url.replace(/^https?:\/\/(www\.)?/, '')}
             </a>
           </li>
         ))}
       </ul>
 
-      <Section title="About">
-        <p>{cv.summary}</p>
-      </Section>
+      {basics.summary && (
+        <Section title="About">
+          <p>{basics.summary}</p>
+        </Section>
+      )}
 
-      <Section title="Experience">
-        {cv.experience.map((job) => (
-          <article key={job.company + job.period} className="item">
-            <div className="item-head">
-              <h3>
-                {job.role} <span className="muted">· {job.company}</span>
-              </h3>
-              <span className="muted">{job.period}</span>
-            </div>
-            {job.location && <p className="muted small">{job.location}</p>}
-            <ul>
-              {job.points.map((p) => (
-                <li key={p}>{p}</li>
-              ))}
-            </ul>
-          </article>
-        ))}
-      </Section>
-
-      <Section title="Education">
-        {cv.education.map((e) => (
-          <article key={e.school} className="item">
-            <div className="item-head">
-              <h3>
-                {e.degree} <span className="muted">· {e.school}</span>
-              </h3>
-              <span className="muted">{e.period}</span>
-            </div>
-          </article>
-        ))}
-      </Section>
-
-      <Section title="Skills">
-        <dl className="skills">
-          {cv.skills.map((s) => (
-            <div key={s.group}>
-              <dt>{s.group}</dt>
-              <dd>{s.items.join(', ')}</dd>
-            </div>
+      {work.length > 0 && (
+        <Section title="Experience">
+          {work.map((job) => (
+            <article key={job.name + job.startDate} className="item">
+              <div className="item-head">
+                <h3>
+                  {job.position} <span className="muted">· {job.name}</span>
+                </h3>
+                <span className="muted">
+                  {formatDate(job.startDate)} – {formatDate(job.endDate)}
+                </span>
+              </div>
+              {job.summary && <p className="muted small">{job.summary}</p>}
+              {job.highlights?.length > 0 && (
+                <ul>
+                  {job.highlights.map((h) => (
+                    <li key={h}>{h}</li>
+                  ))}
+                </ul>
+              )}
+              {job.keywords?.length > 0 && (
+                <ul className="tags">
+                  {job.keywords.map((k) => (
+                    <li key={k}>{k}</li>
+                  ))}
+                </ul>
+              )}
+            </article>
           ))}
-        </dl>
-      </Section>
+        </Section>
+      )}
 
-      {cv.languages?.length > 0 && (
+      {education.length > 0 && (
+        <Section title="Education">
+          {education.map((e) => (
+            <article key={e.institution} className="item">
+              <div className="item-head">
+                <h3>
+                  {[e.studyType, e.area].filter(Boolean).join(' in ')}{' '}
+                  <span className="muted">· {e.institution}</span>
+                </h3>
+                <span className="muted">
+                  {formatDate(e.startDate)} – {formatDate(e.endDate)}
+                </span>
+              </div>
+            </article>
+          ))}
+        </Section>
+      )}
+
+      {skills.length > 0 && (
+        <Section title="Skills">
+          <dl className="skills">
+            {skills.map((s) => (
+              <div key={s.name}>
+                <dt>{s.name}</dt>
+                <dd>{s.keywords.join(', ')}</dd>
+              </div>
+            ))}
+          </dl>
+        </Section>
+      )}
+
+      {languages.length > 0 && (
         <Section title="Languages">
-          <p>{cv.languages.join(' · ')}</p>
+          <p>
+            {languages
+              .map((l) => (l.fluency ? `${l.language} — ${l.fluency}` : l.language))
+              .join(' · ')}
+          </p>
         </Section>
       )}
 
       <footer className="footer muted small">
-        Last updated {new Date(__BUILD_DATE__).toLocaleDateString()}
+        Last updated {new Date(__BUILD_DATE__).toLocaleDateString('en-GB')}
       </footer>
     </main>
   )

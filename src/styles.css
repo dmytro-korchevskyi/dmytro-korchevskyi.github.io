@@ -46,3 +46,6 @@ h3 { margin: 0; font-size: 1.05rem; }
   .page { padding: 0; }
   a { color: inherit; }
 }
+.tags { list-style: none; padding: 0 !important; margin: 8px 0 0 !important; display: flex; flex-wrap: wrap; gap: 6px; }
+.tags li { font-size: 0.8rem; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; color: var(--muted); }
+@media print { .tags { display: none; } .item { break-inside: avoid; } }
