@@ -1,6 +1,6 @@
 import resume from './data-provider/resume.json'
 
-const { basics, work = [], education = [], skills = [], languages = [] } = resume
+const { basics, work = [], education = [], certificates = [], skills = [], languages = [] } = resume
 
 function formatDate(d) {
   if (!d) return 'Present'
@@ -116,6 +116,28 @@ export default function App() {
                 <span className="muted">
                   {formatDate(e.startDate)} – {formatDate(e.endDate)}
                 </span>
+              </div>
+            </article>
+          ))}
+        </Section>
+      )}
+
+      {certificates.length > 0 && (
+        <Section title="Certifications">
+          {certificates.map((c) => (
+            <article key={c.name} className="item">
+              <div className="item-head">
+                <h3>
+                  {c.url ? (
+                    <a href={c.url} target="_blank" rel="noreferrer">
+                      {c.name}
+                    </a>
+                  ) : (
+                    c.name
+                  )}{' '}
+                  {c.issuer && <span className="muted">· {c.issuer}</span>}
+                </h3>
+                {c.date && <span className="muted">{formatDate(c.date)}</span>}
               </div>
             </article>
           ))}
