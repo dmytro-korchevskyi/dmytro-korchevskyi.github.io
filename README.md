@@ -21,3 +21,11 @@ npm run build    # outputs to dist/
    The base path is detected automatically for both repo types.
 
 "Download PDF" uses the browser's print dialog with a print-friendly stylesheet.
+
+## PDF version
+`public/<Name>_CV.pdf` is generated from `src/data-provider/resume.json` (layout in `scripts/generate-pdf.mjs`):
+- automatically while `npm run dev` is running, every time you save resume.json
+- on every `npm run build` (so the deployed site always has a fresh PDF)
+- manually with `npm run pdf`
+
+The "Download PDF" button links to that file. Commit the regenerated PDF together with resume.json.

@@ -42,8 +42,8 @@
       "keywords": [
         "BrighterScript",
         "SceneGraph",
-        "Bitmovin Player",
         "Google Analytics",
+        "LaunchDarkly",
         "GraphQL",
         "Node.js",
         "GitHub Actions"
@@ -62,7 +62,6 @@
       "keywords": [
         "BrightScript",
         "SceneGraph",
-        "Bitmovin Player",
         "Echo Analytics",
         "Node.js",
         "GitHub Actions"

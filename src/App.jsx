@@ -5,7 +5,7 @@ const { basics, work = [], education = [], certificates = [], skills = [], langu
 function formatDate(d) {
   if (!d) return 'Present'
   const [y, m] = d.split('-')
-  return m ? new Date(+y, +m - 1).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }) : y
+  return m ? `${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+m - 1]} ${y}` : y
 }
 
 function Section({ title, children }) {
@@ -33,9 +33,9 @@ export default function App() {
             {basics.remote && ` · ${basics.remote}`}
           </p>
         </div>
-        <button className="print" onClick={() => window.print()}>
+        <a className="print" href={`${import.meta.env.BASE_URL}${__CV_PDF__}`} download>
           Download PDF
-        </button>
+        </a>
       </header>
 
       <ul className="contacts">
