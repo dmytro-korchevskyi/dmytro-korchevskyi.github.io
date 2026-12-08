@@ -4,7 +4,7 @@
     "name": "Dmytro Korchevskyi",
     "label": "Lead Software Engineer · Roku & OTT Video",
     "email": "korchevskiydmitriy@gmail.com",
-    "summary": "Software engineer with 13 years in client-side development, including almost 8 years building Roku apps for media companies such as Deltatre, The Walt Disney Company and ITV. I work across video playback, DRM, server-side ads and analytics on Roku, and build React front-ends for the web. Experienced in app architecture, leading small teams and working with customers in distributed Scrum and Kanban teams.",
+    "summary": "Software engineer with 13 years in client-side development, including almost 8 years building Roku apps for media brands such as BBC (BritBox), Disney, ABC News and ITV. I work across video playback, DRM, server-side ads and analytics on Roku, and build React front-ends for the web. Experienced in app architecture, leading small teams and working with customers in distributed Scrum and Kanban teams.",
     "location": {
       "city": "Vinnytsia",
       "countryCode": "UA"
@@ -25,19 +25,19 @@
       "Cut BritBox Roku app start-up time from 15–20 s to ~5 s and halved player loading time (8–10 s to 3–5 s)",
       "Owned app architecture for Disney's DisneyNOW Roku app and maintained the Disney Channel, Disney XD and Disney Junior channels on a shared codebase",
       "Led an ITV team that added Widevine DRM to VOD, trialled server-side ad insertion and fixed slow simulcast start-up",
-      "Built React front-ends for Bedrock and the BTC-Alpha crypto exchange"
-    ]
+      "Built the GraphQL and REST API clients for the SportsEngine Play Roku app"
+    ],
+    "remote": "Open to remote"
   },
   "work": [
     {
-      "name": "SportsEngine Play Roku app",
+      "name": "Versant — SportsEngine Play",
       "position": "Lead Software Engineer",
       "startDate": "2026-02",
       "summary": "Roku application for live video streaming and on-demand replay platform for youth and amateur sports teams and leagues. Part-time, team of 3 developers and 1 QA.",
       "highlights": [
-        "Develop Roku app from scratch to meet all necessary requirements",
-        "Wrote the app's GraphQL client and REST API client for Roku",
-        "Support and maintain the shared codebase"
+        "Building the SportsEngine Play Roku app from scratch: live streams and on-demand replays",
+        "Wrote the app's GraphQL client and REST API client for Roku"
       ],
       "keywords": [
         "BrighterScript",
@@ -56,8 +56,8 @@
       "endDate": "2026-10",
       "summary": "White-label Roku application. Team of 6 developers and 1 QA.",
       "highlights": [
-        "Develop new features for a white-label Roku app that serves 10+ customer setups from one codebase",
-        "Support and maintain the shared codebase"
+        "Developed new features for a white-label Roku app that serves 10+ customer setups from one codebase",
+        "Supported and maintained the shared codebase"
       ],
       "keywords": [
         "BrightScript",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "name": "EPAM Systems — client: BBC - Britbox",
+      "name": "EPAM Systems — client: BBC (BritBox)",
       "position": "Lead Software Engineer",
       "startDate": "2022-12",
       "endDate": "2026-08",
@@ -125,7 +125,6 @@
         "BrightScript",
         "SceneGraph",
         "Widevine",
-        "DRM",
         "SSAI",
         "REST"
       ]
@@ -135,12 +134,15 @@
       "position": "Senior Software Engineer",
       "startDate": "2020-08",
       "endDate": "2021-08",
-      "summary": "Front-end development for Bedrock. Team of 20+ developers and 10+ QA.",
+      "summary": "Smart TV streaming app for LG, Samsung, Philips and PlayStation 4. Team of 20+ developers and 10+ QA.",
       "highlights": [
-        "Developed the front-end app",
+        "Developed the front-end app in React and Redux",
+        "Improved app performance and reduced package size",
+        "Took the app through platform certification",
         "Wrote unit tests"
       ],
       "keywords": [
+        "Smart TV",
         "React",
         "Redux",
         "Node.js",
@@ -152,7 +154,7 @@
       "position": "Key Software Engineer",
       "startDate": "2019-04",
       "endDate": "2020-05",
-      "summary": "ABCNews Roku app. Team of 4 developers, 2 QA",
+      "summary": "ABC News Roku app. Team of 4 developers and 2 QA.",
       "highlights": [
         "Built the ABC News Roku app on the same architecture as DisneyNOW, adapted to a video-on-home layout where video plays directly on the home screen",
         "Built the Breaking News feature: long polling for alerts and a dialog that can interrupt current playback",
@@ -254,7 +256,6 @@
         "BrightScript",
         "TypeScript",
         "JavaScript",
-        "ActionScript 3",
         "HTML5",
         "SASS/SCSS",
         "GraphQL"
@@ -307,15 +308,6 @@
         "Styled Components",
         "Ionic",
         "Apache Cordova"
-      ]
-    },
-    {
-      "name": "Games",
-      "keywords": [
-        "Cocos2d-js",
-        "Robotlegs",
-        "PureMVC",
-        "Adobe AIR"
       ]
     },
     {

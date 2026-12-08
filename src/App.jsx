@@ -30,6 +30,7 @@ export default function App() {
           <p className="subtitle">
             {basics.label}
             {location && ` · ${location}`}
+            {basics.remote && ` · ${basics.remote}`}
           </p>
         </div>
         <button className="print" onClick={() => window.print()}>
@@ -61,6 +62,13 @@ export default function App() {
       {basics.summary && (
         <Section title="About">
           <p>{basics.summary}</p>
+          {basics.highlights?.length > 0 && (
+            <ul className="highlights">
+              {basics.highlights.map((h) => (
+                <li key={h}>{h}</li>
+              ))}
+            </ul>
+          )}
         </Section>
       )}
 
