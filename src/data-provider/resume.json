@@ -2,161 +2,352 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Dmytro Korchevskyi",
-    "label": "Senior Software Engineer",
-    "summary": "More than 10 years of software development experience on interactive client-side applications for the media domain, using BrightScript, TypeScript and JavaScript. I build playback for Roku, Web, Smart TV and OTT platforms. Practical knowledge of OOP and design patterns, experience with Scrum, Kanban and Waterfall, and a track record of working in distributed teams. Team player, self-motivated, comfortable with tight deadlines.",
-    "location": { "city": "Vinnytsia", "countryCode": "UA" },
+    "label": "Lead Software Engineer · Roku & OTT Video",
+    "email": "korchevskiydmitriy@gmail.com",
+    "summary": "Software engineer with 13 years in client-side development, including almost 8 years building Roku apps for media companies such as Deltatre, The Walt Disney Company and ITV. I work across video playback, DRM, server-side ads and analytics on Roku, and build React front-ends for the web. Experienced in app architecture, leading small teams and working with customers in distributed Scrum and Kanban teams.",
+    "location": {
+      "city": "Vinnytsia",
+      "countryCode": "UA"
+    },
     "profiles": [
-      { "network": "GitHub", "username": "dmytro-korchevskyi", "url": "https://github.com/dmytro-korchevskyi" }
+      {
+        "network": "GitHub",
+        "username": "dmytro-korchevskyi",
+        "url": "https://github.com/dmytro-korchevskyi"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "dmytro-korchevskyi-5580b1138",
+        "url": "https://www.linkedin.com/in/dmytro-korchevskyi-5580b1138/"
+      }
+    ],
+    "highlights": [
+      "Cut BritBox Roku app start-up time from 15–20 s to ~5 s and halved player loading time (8–10 s to 3–5 s)",
+      "Owned app architecture for Disney's DisneyNOW Roku app and maintained the Disney Channel, Disney XD and Disney Junior channels on a shared codebase",
+      "Led an ITV team that added Widevine DRM to VOD, trialled server-side ad insertion and fixed slow simulcast start-up",
+      "Built React front-ends for Bedrock and the BTC-Alpha crypto exchange"
     ]
   },
   "work": [
     {
-      "name": "EPAM Systems",
+      "name": "SportsEngine Play Roku app",
       "position": "Lead Software Engineer",
-      "startDate": "2026-08",
-      "summary": "Customer: DICE. White-label Roku channel serving 10+ customer setups. Team: 1 PM, 5 developers, 1 QA.",
+      "startDate": "2026-02",
+      "summary": "Roku application for live video streaming and on-demand replay platform for youth and amateur sports teams and leagues. Part-time, team of 3 developers and 1 QA.",
       "highlights": [
-        "Maintained the white-label channel and developed new features across 10+ customer setups",
-        "Refactoring and bug fixing"
+        "Develop Roku app from scratch to meet all necessary requirements",
+        "Wrote the app's GraphQL client and REST API client for Roku",
+        "Support and maintain the shared codebase"
       ],
-      "keywords": ["BrightScript", "BrighterScript", "SceneGraph", "Node.js", "Charles Proxy", "Jira"]
+      "keywords": [
+        "BrighterScript",
+        "SceneGraph",
+        "Bitmovin Player",
+        "Google Analytics",
+        "GraphQL",
+        "Node.js",
+        "GitHub Actions"
+      ]
     },
     {
-      "name": "EPAM Systems",
+      "name": "EPAM Systems — client: DICE",
+      "position": "Lead Software Engineer",
+      "startDate": "2026-08",
+      "endDate": "2026-10",
+      "summary": "White-label Roku application. Team of 6 developers and 1 QA.",
+      "highlights": [
+        "Develop new features for a white-label Roku app that serves 10+ customer setups from one codebase",
+        "Support and maintain the shared codebase"
+      ],
+      "keywords": [
+        "BrightScript",
+        "SceneGraph",
+        "Bitmovin Player",
+        "Echo Analytics",
+        "Node.js",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "EPAM Systems — client: BBC - Britbox",
       "position": "Lead Software Engineer",
       "startDate": "2022-12",
       "endDate": "2026-08",
-      "summary": "Customer: BBC. Team: 1 PM, 10 developers, 6 QA.",
+      "summary": "BritBox (BBC) streaming app for Roku. Team of 10 developers for all FE platforms (2 Roku developers) and 6+ QA.",
       "highlights": [
-        "Maintained the Roku application and developed new features",
-        "Refactoring and bug fixing"
+        "Reduced cold start to rendered home screen from 15–20 s to ~5 s by rebuilding the legacy startup flow and home page rendering (new render component, virtualization, pagination, caching)",
+        "Cut player loading time roughly in half, from 8–10 s to 3–5 s, by reworking the player loading flow",
+        "Refactored legacy flows across the app and developed new features",
+        "Worked with Bitmovin Player for playback and Echo Analytics for tracking"
       ],
-      "keywords": ["BrightScript", "BrighterScript", "SceneGraph", "Node.js", "Charles Proxy", "Jira"]
+      "keywords": [
+        "BrightScript",
+        "SceneGraph",
+        "Bitmovin Player",
+        "Echo Analytics",
+        "Node.js",
+        "GitHub Actions"
+      ]
     },
     {
-      "name": "alp.com",
-      "position": "Lead Software Engineer",
-      "startDate": "2021-06",
-      "endDate": "2022-11",
-      "summary": "Crypto exchange. Team: 1 PM, 4 developers (1 team lead, 3 senior engineers).",
+      "name": "BTC-Alpha",
+      "position": "Senior Front-end Engineer",
+      "startDate": "2021-09",
+      "endDate": "2022-10",
+      "summary": "Cryptocurrency exchange. Team of 10+ developers and 2 QA.",
       "highlights": [
-        "Resolved performance issues",
-        "Refactoring and bug fixing"
+        "Designed and built the front-end application, improving UX and interface functionality",
+        "Implemented responsive design and optimised application performance",
+        "Integrated front-end features with back-end services",
+        "Took part in code reviews to keep code consistent and maintainable"
       ],
-      "keywords": ["SceneGraph", "BrightScript", "Node.js", "Postman", "Charles Proxy"]
+      "keywords": [
+        "React",
+        "Redux",
+        "MobX",
+        "JavaScript",
+        "SASS/SCSS"
+      ]
     },
     {
-      "name": "EPAM Systems",
+      "name": "EPAM Systems — client: ITV",
       "position": "Team Lead",
       "startDate": "2021-03",
       "endDate": "2021-07",
-      "summary": "Customer: ITV. SSAI and DRM support for the Roku app. Led a team of two developers.",
+      "summary": "ITV's Roku app: stream testing, server-side ad insertion and DRM. Team of 3 developers, 2 QA and 1 PM. Part-time, in parallel with the Bedrock project.",
       "highlights": [
-        "Implemented server-side ad insertion (SSAI)",
-        "Implemented Widevine DRM support",
-        "Performance optimization, refactoring and bug fixing"
+        "Led a team of 2 developers and was the main contact with the customer",
+        "Added Widevine DRM to VOD assets",
+        "Tested a channel with server-side ad insertion (SSAI)",
+        "Investigated the slow start-up of simulcast streams and fixed it"
       ],
-      "keywords": ["BrightScript", "SceneGraph", "RAF", "Widevine", "SSAI"]
+      "keywords": [
+        "BrightScript",
+        "SceneGraph",
+        "Widevine",
+        "DRM",
+        "SSAI",
+        "REST"
+      ]
     },
     {
-      "name": "EPAM Systems",
+      "name": "EPAM Systems — client: Bedrock",
       "position": "Senior Software Engineer",
-      "startDate": "2021-05",
-      "endDate": "2021-06",
-      "summary": "Customer: Bedrock. Smart TV application for LG, Samsung, Philips and PS4. Role: lead developer in a team of 9 developers.",
-      "highlights": [
-        "Resolved performance issues and optimized package size",
-        "Took the app through platform certification",
-        "Refactoring and bug fixing"
-      ],
-      "keywords": ["Smart TV", "Node.js", "Postman", "Insomnia"]
-    },
-    {
-      "name": "EPAM Systems",
-      "position": "Senior Software Engineer",
-      "startDate": "2018-11",
+      "startDate": "2020-08",
       "endDate": "2021-08",
-      "summary": "Development and maintenance of Roku applications for Disney ABC brands: streaming and VOD integration, DRM.",
+      "summary": "Front-end development for Bedrock. Team of 20+ developers and 10+ QA.",
       "highlights": [
-        "Implemented Adobe Heartbeat analytics for audio and video",
-        "Updated the closed caption dialog and Omniture analytics",
-        "Removed deprecated APIs from the application"
+        "Developed the front-end app",
+        "Wrote unit tests"
       ],
-      "keywords": ["BrightScript", "SceneGraph", "REST", "Adobe Pass", "Omniture", "comScore"]
+      "keywords": [
+        "React",
+        "Redux",
+        "Node.js",
+        "ESLint"
+      ]
     },
     {
-      "name": "EPAM Systems",
-      "position": "Software Engineer",
-      "startDate": "2018-02",
-      "endDate": "2018-07",
-      "summary": "Customer: Disney-ABC Television Group. New ABC channel for Roku: live network, full episodes and the Oscars, with TV provider sign-in, HLS playback with closed captions, and analytics (Nielsen, Omniture, comScore, Telemetry).",
+      "name": "EPAM Systems — client: ABC News",
+      "position": "Key Software Engineer",
+      "startDate": "2019-04",
+      "endDate": "2020-05",
+      "summary": "ABCNews Roku app. Team of 4 developers, 2 QA",
       "highlights": [
-        "Built All Shows, navigation bar, error handling, telemetry and authentication",
-        "API integration, navigation logic, UI and analytics fixes"
+        "Built the ABC News Roku app on the same architecture as DisneyNOW, adapted to a video-on-home layout where video plays directly on the home screen",
+        "Built the Breaking News feature: long polling for alerts and a dialog that can interrupt current playback",
+        "Integrated authentication and authorisation",
+        "Built the VOD player and worked on UI and business logic across the app"
       ],
-      "keywords": ["BrightScript", "SceneGraph", "HLS", "Adobe Pass", "Omniture", "comScore"]
+      "keywords": [
+        "BrightScript",
+        "SceneGraph",
+        "HLS",
+        "DASH",
+        "Widevine"
+      ]
     },
     {
-      "name": "EPAM Systems",
-      "position": "Software Engineer",
+      "name": "EPAM Systems — client: The Walt Disney Company",
+      "position": "Key Software Engineer",
       "startDate": "2017-03",
-      "endDate": "2017-12",
-      "summary": "Customer: Disney-ABC Television Group. DisneyNOW app for Roku built on SceneGraph, bringing VOD and live content from Disney Channel, Disney Junior and Disney XD into one app, with profiles and a Junior mode.",
+      "endDate": "2019-03",
+      "summary": "DisneyNOW Roku app, plus maintenance of the Disney Channel, Disney XD and Disney Junior Roku channels on the same codebase. Team of 7 developers, 4 QA and 1 PM/BA.",
       "highlights": [
-        "Built welcome, profiles, keyboard and congrats screens",
-        "Error handling, telemetry, authentication and UI"
+        "Owned the architecture of the DisneyNOW Roku app, whose codebase also runs 3 channels (Disney Channel, Disney XD, Disney Junior)",
+        "Integrated authentication and authorisation",
+        "Built the Home and All Shows screens and the VOD player, and worked on UI and business logic across the app",
+        "Designed a request handling and caching system that reduced repeat API calls and made screens load faster"
       ],
-      "keywords": ["BrightScript", "SceneGraph", "HLS", "Adobe Pass", "REST"]
+      "keywords": [
+        "BrightScript",
+        "SceneGraph",
+        "HLS",
+        "DASH",
+        "Widevine"
+      ]
     },
     {
-      "name": "EPAM Systems",
+      "name": "Onseo",
       "position": "Software Engineer",
       "startDate": "2016-03",
-      "endDate": "2017-03",
-      "summary": "Customer: Disney-ABC Television Group. WATCH ABC and WATCH ABC Family channels for Roku: live TV, full episodes, TV provider sign-in, HLS playback with closed captions.",
+      "endDate": "2017-02",
+      "summary": "Real Madrid predictions game (football betting). Team of 4 developers and 2 QA.",
       "highlights": [
-        "Telemetry, Omniture analytics, authentication and API integration",
-        "Navigation logic, UI and analytics fixes"
+        "Developed the mobile app and fixed bugs"
       ],
-      "keywords": ["BrightScript", "HLS", "Adobe Pass", "Omniture", "comScore"]
+      "keywords": [
+        "JavaScript",
+        "Ionic",
+        "Apache Cordova",
+        "SASS/SCSS"
+      ]
     },
     {
-      "name": "On Seo",
+      "name": "Onseo",
       "position": "Software Engineer",
-      "startDate": "2016-02",
-      "endDate": "2017-03",
-      "summary": "Slot games for mobile devices.",
-      "highlights": ["Built an Android application on Cocos2d-x JS"],
-      "keywords": ["Cocos2d-x JS", "Android SDK"]
-    },
-    {
-      "name": "Win-Interactive",
-      "position": "Software Engineer",
-      "startDate": "2015-04",
+      "startDate": "2015-09",
       "endDate": "2016-02",
-      "summary": "Customer: Winnie LTD. Winnie World, a game that teaches children English. Role: developer lead.",
-      "highlights": ["Led development of the game"],
-      "keywords": ["Cocos2d-x JS"]
+      "summary": "Social casino games. Client team of 10 developers and 10 QA.",
+      "highlights": [
+        "Developed the application client"
+      ],
+      "keywords": [
+        "JavaScript",
+        "Cocos2d-JS",
+        "Node.js",
+        "REST"
+      ]
     },
     {
       "name": "Win-Interactive",
       "position": "Junior Software Engineer",
+      "startDate": "2013-03",
+      "endDate": "2015-08",
       "url": "http://www.win-interactive.com/",
-      "startDate": "2013-08",
-      "endDate": "2015-04",
-      "summary": "Customer: Big Fish Games. Ported Flash hidden-object games from PC to iOS, including Echoes of the Past: The Citadels of Time and The Agency of Anomalies series.",
-      "highlights": ["Ported four Flash games from PC to iOS"],
-      "keywords": ["ActionScript 3", "iOS"]
+      "summary": "Casino games (Blackjack and Roulette) and Flash games ported from PC to iOS, including Echoes of the Past: The Citadels of Time and The Agency of Anomalies series. Team of 5 developers and 2 QA.",
+      "highlights": [
+        "Developed and ported games to iOS",
+        "Optimised memory use and loading times",
+        "Localised games for other markets"
+      ],
+      "keywords": [
+        "ActionScript 3",
+        "Adobe AIR",
+        "Adobe Flash"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Vinnytsia State Pedagogical University",
+      "studyType": "Master's degree",
+      "area": "Mathematics and Informatics",
+      "startDate": "2003",
+      "endDate": "2009"
     }
   ],
   "skills": [
-    { "name": "Languages", "keywords": ["BrightScript", "TypeScript", "JavaScript", "ActionScript 3", "HTML5", "CSS3"] },
-    { "name": "Roku", "keywords": ["SceneGraph", "RAF", "BrighterScript"] },
-    { "name": "Web", "keywords": ["React", "Redux", "MobX State Tree", "Styled Components", "PureMVC", "Apache Cordova"] },
-    { "name": "Games", "keywords": ["Cocos2d-js"] }
+    {
+      "name": "Programming",
+      "keywords": [
+        "BrightScript",
+        "TypeScript",
+        "JavaScript",
+        "ActionScript 3",
+        "HTML5",
+        "SASS/SCSS",
+        "GraphQL"
+      ]
+    },
+    {
+      "name": "Roku platform",
+      "keywords": [
+        "SceneGraph",
+        "BrighterScript",
+        "Roku promises",
+        "Roku certification",
+        "Deep Linking",
+        "ECP",
+        "Instant Resume",
+        "Continuous Play",
+        "Voice controls",
+        "Roku Pay",
+        "Rooibos"
+      ]
+    },
+    {
+      "name": "Video & playback",
+      "keywords": [
+        "HLS",
+        "DASH",
+        "Widevine DRM",
+        "PlayReady DRM",
+        "Bitmovin Player",
+        "Closed captions (608/708, WebVTT)",
+        "Trick play (BIF)"
+      ]
+    },
+    {
+      "name": "Ads & analytics",
+      "keywords": [
+        "RAF",
+        "SSAI",
+        "Adobe Analytics / Heartbeat",
+        "Echo Analytics"
+      ]
+    },
+    {
+      "name": "Web",
+      "keywords": [
+        "React",
+        "Redux",
+        "MobX",
+        "MobX State Tree",
+        "Styled Components",
+        "Ionic",
+        "Apache Cordova"
+      ]
+    },
+    {
+      "name": "Games",
+      "keywords": [
+        "Cocos2d-js",
+        "Robotlegs",
+        "PureMVC",
+        "Adobe AIR"
+      ]
+    },
+    {
+      "name": "Tools",
+      "keywords": [
+        "GitHub Actions",
+        "Jenkins",
+        "Charles Proxy",
+        "Postman",
+        "Jira",
+        "Figma"
+      ]
+    },
+    {
+      "name": "Ways of working",
+      "keywords": [
+        "Team leadership",
+        "Customer communication",
+        "Code review",
+        "Scrum",
+        "Kanban"
+      ]
+    }
   ],
   "languages": [
-    { "language": "Ukrainian" },
-    { "language": "English" }
+    {
+      "language": "Ukrainian",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Upper-intermediate (B2)"
+    }
   ]
 }
