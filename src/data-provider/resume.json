@@ -46,7 +46,8 @@
         "LaunchDarkly",
         "GraphQL",
         "Node.js",
-        "GitHub Actions"
+        "GitHub Actions",
+        "BrightScript Profiler"
       ]
     },
     {
@@ -64,7 +65,8 @@
         "SceneGraph",
         "Echo Analytics",
         "Node.js",
-        "GitHub Actions"
+        "GitHub Actions",
+        "BrightScript Profiler"
       ]
     },
     {
@@ -85,7 +87,8 @@
         "Bitmovin Player",
         "Echo Analytics",
         "Node.js",
-        "GitHub Actions"
+        "GitHub Actions",
+        "BrightScript Profiler"
       ]
     },
     {
@@ -125,7 +128,8 @@
         "SceneGraph",
         "Widevine",
         "SSAI",
-        "REST"
+        "REST",
+        "BrightScript Profiler"
       ]
     },
     {
@@ -312,9 +316,10 @@
     {
       "name": "Tools",
       "keywords": [
+        "BrightScript Profiler",
         "GitHub Actions",
-        "Jenkins",
         "Charles Proxy",
+        "Carabiner",
         "Postman",
         "Jira",
         "Figma"
