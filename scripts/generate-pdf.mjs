@@ -14,24 +14,26 @@ export function pdfFileName(resume) {
   return `${resume.basics.name.replace(/\s+/g, '_')}_CV.pdf`
 }
 
-const accent = '#0969da'
-const muted = '#57606a'
+const accent = '#1e90ff'
+const muted = '#646464'
+const heading = '#000000'
+const roku = '#4f01a3' // official Roku Purple
 const s = StyleSheet.create({
-  page: { padding: 36, fontSize: 9.5, fontFamily: 'Helvetica', color: '#1f2328', lineHeight: 1.4 },
-  name: { fontSize: 22, fontFamily: 'Helvetica-Bold', lineHeight: 1.15, marginBottom: 2 },
-  label: { fontSize: 11.5, color: muted, marginTop: 2 },
+  page: { padding: 36, fontSize: 9.5, fontFamily: 'Helvetica', color: '#3e3e3e', lineHeight: 1.4 },
+  name: { fontSize: 22, fontFamily: 'Helvetica-Bold', lineHeight: 1.15, marginBottom: 2, color: heading },
+  label: { fontSize: 11.5, color: accent, marginTop: 2 },
   contacts: { flexDirection: 'row', flexWrap: 'wrap', marginTop: 6, color: muted },
   contact: { marginRight: 12 },
   link: { color: accent, textDecoration: 'none' },
   section: { marginTop: 14 },
   h2: {
-    fontSize: 9, fontFamily: 'Helvetica-Bold', color: muted, textTransform: 'uppercase', letterSpacing: 1,
-    borderBottomWidth: 0.5, borderBottomColor: '#d0d7de', paddingBottom: 3, marginBottom: 6,
+    fontSize: 9, fontFamily: 'Helvetica-Bold', color: heading, textTransform: 'uppercase', letterSpacing: 1,
+    borderBottomWidth: 1.2, borderBottomColor: roku, paddingBottom: 3, marginBottom: 6,
   },
   item: { marginBottom: 8 },
   head: { flexDirection: 'row', justifyContent: 'space-between' },
-  h3: { fontSize: 10.5, fontFamily: 'Helvetica-Bold', flexShrink: 1, paddingRight: 8 },
-  org: { fontFamily: 'Helvetica', color: muted },
+  h3: { fontSize: 10.5, fontFamily: 'Helvetica-Bold', flexShrink: 1, paddingRight: 8, color: heading },
+  org: { fontFamily: 'Helvetica', color: accent },
   date: { color: muted },
   small: { color: muted, marginTop: 1 },
   bullet: { flexDirection: 'row', marginTop: 1.5 },
@@ -39,7 +41,7 @@ const s = StyleSheet.create({
   bulletText: { flex: 1 },
   tags: { color: muted, marginTop: 2, fontSize: 8.5 },
   skillRow: { flexDirection: 'row', marginBottom: 2 },
-  skillName: { width: 105, fontFamily: 'Helvetica-Bold' },
+  skillName: { width: 105, fontFamily: 'Helvetica-Bold', color: heading },
   skillList: { flex: 1 },
 })
 
